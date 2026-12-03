@@ -5,7 +5,6 @@
 I build full-stack web applications with Python and Django, deploy them on AWS, and care about fast, accessible, maintainable software. I've shipped projects ranging from a multi-site attendance platform with hardware integration to a live hotel booking system.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-brandonadhoch.dev-111111?style=for-the-badge)](https://brandonadhoch.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Brandon_Adhoch-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/brandon-adhoch-82954126a/)
 [![Email](https://img.shields.io/badge/Email-info@brandonadhoch.dev-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@brandonadhoch.dev)
 
 ---
